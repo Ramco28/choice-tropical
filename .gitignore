@@ -1,0 +1,6 @@
+node_modules/
+choicetropical.db
+choicetropical.db-shm
+choicetropical.db-wal
+dist/
+.bun/

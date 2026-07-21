@@ -1,0 +1,11 @@
+{
+  "name": "choicetropical",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "workspaces": ["server", "client"],
+  "scripts": {
+    "dev": "bun run --cwd server dev & bun run --cwd client dev",
+    "seed": "bun run seed.ts"
+  }
+}
